@@ -1,0 +1,16 @@
+<h1 class="center">Nuestros productos</h1>
+<img src="/img/banner1.jpg" alt="Moto">
+
+<!-- Inyectar servicio -->
+<section class="productos">
+    @for (producto of productos; track producto.id) {
+        <article class="producto">
+            <img [src]="producto.imagen" [alt]="producto.nombre">
+            <h3>{{producto.nombre}}</h3>
+            <p>{{producto.descripcion}}</p>
+            <strong>{{producto.precio}}</strong>
+            <br>
+            <a href="#">Ver más</a>
+        </article>
+    }
+</section>
